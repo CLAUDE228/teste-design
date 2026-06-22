@@ -1,0 +1,6 @@
+{
+  "name": "Component Showcase Hub",
+  "description": "An interactive showcase hub demonstrating modern high-fidelity components, including 3D Spline scenes, animated floating background paths, and perspective-based keyframe slide carousels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
